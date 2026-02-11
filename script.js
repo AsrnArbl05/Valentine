@@ -27,13 +27,13 @@ const messages = [
     "Bist du dir sicher? 🥺",
     "Wirklich ganz sicher?? 💔",
     "Bist du dir absolut sicher? 😢",
-    "Schatz, bitte... 🥹",
-    "Denk nochmal drüber nach! 💭",
-    "Wenn du nein sagst, werde ich sehr traurig sein... 😔",
-    "Ich werde sehr sehr traurig sein... 💔",
-    "Ich werde sehr sehr sehr traurig sein... 😭",
-    "Ok gut, ich höre auf zu fragen... 🙁",
-    "Nur Spaß! Sag bitte ja! ❤️✨"
+    "BEBIII , BITTTIIIII... 🥹",
+    "Denki nochmal drüber nachi! 💭",
+    "Wenn du nein sagst, bin ich ganz traurigi... 😔",
+    "Ich werde ganz ganz traurigi sein... 💔",
+    "Ich machi gleichi weini... 😭",
+    "Ok Ebuka, ich höre auf zu fragen... 🙁",
+    "Nur Spaß, Veraaarscht! Sag bitti ja! ❤️✨"
 ];
 
 let messageIndex = 0;
